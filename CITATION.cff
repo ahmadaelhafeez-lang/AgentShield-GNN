@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "AgentShield-GNN: A Digital Twin-Driven Spatio-Temporal Graph Neural Network Framework for Enterprise Cyber Threat Detection in Agentic AI Environments"
+message: "If you use this code, please cite the associated manuscript."
+type: software
+authors:
+  - family-names: "Abdelhafeez"
+    given-names: "Ahmed"
+repository-code: "https://github.com/ahmadaelhafeez-lang/AgentShield-GNN"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-07-05"
+keywords:
+  - cybersecurity
+  - intrusion detection
+  - CSE-CIC-IDS2018
+  - agentic AI
+  - LLM security
+  - digital twin
+  - graph neural networks
+  - spatio-temporal learning
+Add citation metadata
